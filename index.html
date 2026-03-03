@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untuk Perempuan Hebat</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Dancing+Script:wght@500;600&display=swap" rel="stylesheet">
+
+<style>
+body{
+  margin:0;
+  font-family:'Playfair Display', serif;
+  background:linear-gradient(135deg,#fdf0f5,#fde2e4,#fce3ec);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+  overflow:hidden;
+  transition:0.8s;
+}
+
+/* ===== ENVELOPE ===== */
+
+.wrapper{
+  position:relative;
+  width:320px;
+  height:260px;
+  cursor:pointer;
+}
+
+.envelope{
+  width:100%;
+  height:160px;
+  background:#fffaf3;
+  position:absolute;
+  bottom:0;
+  border-radius:10px;
+  box-shadow:0 20px 50px rgba(0,0,0,0.15);
+}
+
+.flap{
+  width:0;
+  height:0;
+  border-left:160px solid transparent;
+  border-right:160px solid transparent;
+  border-bottom:100px solid #fce3ec;
+  position:absolute;
+  top:0;
+  left:0;
+  transform-origin:top;
+  transition:1s;
+}
+
+.letter{
+  position:absolute;
+  width:85%;
+  height:180px;
+  background:white;
+  left:7.5%;
+  bottom:20px;
+  border-radius:8px;
+  box-shadow:0 8px 25px rgba(0,0,0,0.1);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:20px;
+  box-sizing:border-box;
+  font-size:15px;
+  transition:1s;
+}
+
+.wrapper.open .flap{
+  transform:rotateX(180deg);
+}
+
+.wrapper.open .letter{
+  transform:translateY(-130px);
+}
+
+/* ===== FULL LETTER ===== */
+
+.full-letter{
+  position:fixed;
+  inset:0;
+  display:none;
+  justify-content:center;
+  align-items:flex-start;
+  padding:80px 20px;
+  overflow-y:auto;
+  background:linear-gradient(135deg,#fdf0f5,#fde2e4,#fce3ec);
+}
+
+.content{
+  max-width:700px;
+  background:#fffaf3;
+  padding:70px;
+  border-radius:20px;
+  box-shadow:0 30px 90px rgba(0,0,0,0.15);
+  line-height:2;
+  font-size:18px;
+  color:#4a4a4a;
+  animation:fadeIn 1.5s ease forwards;
+}
+
+@keyframes fadeIn{
+  from{opacity:0; transform:translateY(40px);}
+  to{opacity:1; transform:translateY(0);}
+}
+
+.header-note{
+  font-family:'Dancing Script',cursive;
+  font-size:28px;
+  text-align:center;
+  margin-bottom:40px;
+  color:#b5838d;
+}
+
+/* floating hearts */
+
+.heart{
+  position:fixed;
+  font-size:18px;
+  animation:float 8s linear infinite;
+  opacity:0.6;
+}
+
+@keyframes float{
+  from{transform:translateY(100vh);}
+  to{transform:translateY(-10vh);}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="wrapper" onclick="openEnvelope()" id="wrapper">
+  <div class="flap"></div>
+  <div class="envelope"></div>
+
+  <div class="letter">
+    💌<br><br>
+    Klik untuk membuka surat ini
+  </div>
+</div>
+
+<div class="full-letter" id="fullLetter">
+  <div class="content">
+
+    <div class="header-note">
+      Untuk perempuan terkuat yang aku kenal 💗
+    </div>
+
+    <p>Untuk kamu,
+    perempuan yang sering terlihat biasa saja,
+    padahal sebenarnya luar biasa.</p>
+
+    <p>Aku tahu kamu jarang mengeluh.
+    Kamu lebih sering diam.
+    Lebih sering bilang “aku gapapa”
+    meskipun sebenarnya kamu lagi capek banget.</p>
+
+    <p>Kamu selalu berusaha kuat,
+    bukan karena kamu nggak pernah lemah,
+    tapi karena kamu nggak mau orang lain ikut khawatir.</p>
+
+    <p>Kamu mungkin nggak sadar
+    seberapa banyak hal yang sudah kamu lewati.
+    Hari-hari berat,
+    kecewa yang kamu pendam sendiri,
+    tangis yang cuma kamu dan Tuhan yang tahu.</p>
+
+    <p>Tapi lihat kamu sekarang.
+    Kamu masih berdiri.
+    Masih berjalan.
+    Masih mencoba lagi dan lagi.</p>
+
+    <p>Itu bukan hal kecil.
+    Itu luar biasa.</p>
+
+    <p>Dunia mungkin nggak selalu adil,
+    kadang terasa keras,
+    kadang terasa sepi,
+    tapi kamu tetap memilih jadi orang yang baik.
+    Kamu tetap peduli.
+    Tetap lembut.
+    Tetap punya hati yang hangat.</p>
+
+    <p>Dan jujur,
+    itu yang bikin kamu beda.</p>
+
+    <p>Kalau suatu hari kamu merasa nggak cukup,
+    merasa tertinggal,
+    merasa gagal,
+    tolong ingat ini baik-baik:</p>
+
+    <p><strong>Kamu sudah lebih dari cukup.
+    Lebih kuat dari yang kamu kira.
+    Lebih hebat dari yang kamu sadari.</strong></p>
+
+    <p>Aku bangga sama kamu.
+    Bangga dengan caramu bertahan.
+    Bangga dengan caramu tumbuh.
+    Bangga dengan caramu tetap jadi diri sendiri,
+    walaupun dunia sering mencoba mengubahmu.</p>
+
+    <p>Terima kasih karena sudah jadi kamu.
+    Terima kasih karena sudah bertahan sejauh ini.
+    Terima kasih karena nggak menyerah.</p>
+
+    <p>Dan kalau suatu saat kamu lelah,
+    nggak apa-apa istirahat.
+    Nggak apa-apa menangis.
+    Nggak apa-apa merasa rapuh.</p>
+
+    <p>Karena perempuan sekuat kamu pun
+    tetap manusia yang punya hati.</p>
+
+    <p>Tetaplah jadi kamu.
+    Perempuan yang kuat,
+    yang hangat,
+    yang berani.</p>
+
+    <p style="font-family:'Dancing Script',cursive;font-size:28px;margin-top:50px;">
+      Dengan tulus,<br>
+      Dedee 💌
+    </p>
+
+  </div>
+</div>
+
+<audio id="bgMusic" src="lagu.mp3" loop></audio>
+
+<script>
+function openEnvelope(){
+  const wrapper=document.getElementById("wrapper");
+  const fullLetter=document.getElementById("fullLetter");
+  const music=document.getElementById("bgMusic");
+
+  wrapper.classList.add("open");
+
+  setTimeout(()=>{
+    wrapper.style.display="none";
+    document.body.style.alignItems="flex-start";
+    document.body.style.overflow="auto";
+    fullLetter.style.display="flex";
+    music.play();
+  },1000);
+}
+
+/* floating hearts generator */
+for(let i=0;i<15;i++){
+  const heart=document.createElement("div");
+  heart.classList.add("heart");
+  heart.innerHTML="💗";
+  heart.style.left=Math.random()*100+"vw";
+  heart.style.animationDuration=(6+Math.random()*6)+"s";
+  document.body.appendChild(heart);
+}
+</script>
+
+</body>
+</html>
